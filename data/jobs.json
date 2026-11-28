@@ -11331,38 +11331,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-11-28T22:36+05:30"
+      "updated_at": "2026-11-29T05:23+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J721",
-    "company": "Walmart Global Tech India",
-    "title": "SENIOR, DATA SCIENTIST",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-11-26)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-walmart-global-tech-india-4493843460",
-    "source": "Walmart Global Tech India Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Walmart Global Tech India. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-11-28T22:36+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J722",
     "company": "Dar",
     "title": "Applied Scientist (Spatial Intelligence)",
     "location": "Bengaluru, Karnataka, India",
@@ -11383,38 +11357,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-11-28T22:36+05:30"
+      "updated_at": "2026-11-29T05:23+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J723",
-    "company": "EY",
-    "title": "TTT - Data Scientist - Tax Senior",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-11-26)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/ttt-data-scientist-tax-senior-at-ey-4484692535",
-    "source": "EY Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at EY. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-11-28T22:36+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J724",
+    "id": "J722",
     "company": "Deltek",
     "title": "Sr Data Scientist",
     "location": "Bengaluru, Karnataka, India",
@@ -11435,12 +11383,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-11-28T22:36+05:30"
+      "updated_at": "2026-11-29T05:23+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J725",
+    "id": "J723",
     "company": "Ocado Group",
     "title": "Senior Data Scientist",
     "location": "London, England, United Kingdom",
@@ -11461,12 +11409,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-11-28T22:36+05:30"
+      "updated_at": "2026-11-29T05:23+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J726",
+    "id": "J724",
     "company": "talabat",
     "title": "Sr. Data Scientist (AI &amp; ML)",
     "location": "Dubai, Dubai, United Arab Emirates",
@@ -11487,7 +11435,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-11-28T22:36+05:30"
+      "updated_at": "2026-11-29T05:23+05:30"
     },
     "tier": "other"
   }
