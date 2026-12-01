@@ -11331,8 +11331,112 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-11-30T17:34+05:30"
+      "updated_at": "2026-12-01T08:24+05:30"
     },
     "tier": "top"
+  },
+  {
+    "id": "J721",
+    "company": "Unique Identification Authority of India (UIDAI)",
+    "title": "Senior Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 9 hours ago (2026-11-30)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-unique-identification-authority-of-india-uidai-4495994716",
+    "source": "Unique Identification Authority of India (UIDAI) Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Unique Identification Authority of India (UIDAI). Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-01T08:24+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J722",
+    "company": "ABB",
+    "title": "Talent Pool -FP&amp;A- Data Scientist / Analytics Specialist /  Data &amp; AI Specialist",
+    "location": "Bengaluru East, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 3 hours ago (2026-11-30)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/talent-pool-fp-a-data-scientist-analytics-specialist-data-ai-specialist-at-abb-4431720847",
+    "source": "ABB Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at ABB. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-01T08:24+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J723",
+    "company": "AddAptech",
+    "title": "Lead Data Scientist - GCP - Vertex AI",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 11 hours ago (2026-11-30)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/lead-data-scientist-gcp-vertex-ai-at-addaptech-4496361188",
+    "source": "AddAptech Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at AddAptech. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-01T08:24+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J724",
+    "company": "Seven N Half",
+    "title": "Lead - Data Science",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 13 hours ago (2026-11-30)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/lead-data-science-at-seven-n-half-4494540275",
+    "source": "Seven N Half Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Seven N Half. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-01T08:24+05:30"
+    },
+    "tier": "other"
   }
 ]
