@@ -11331,7 +11331,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
+      "updated_at": "2026-12-03T03:23+05:30"
     },
     "tier": "top"
   },
@@ -11342,7 +11342,7 @@
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 6 hours ago (2026-12-01)",
+    "posted": "Posted 1 day ago (2026-12-01)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11357,7 +11357,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
+      "updated_at": "2026-12-03T03:23+05:30"
     },
     "tier": "top"
   },
@@ -11368,7 +11368,7 @@
     "location": "Bengaluru East, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 11 hours ago (2026-12-01)",
+    "posted": "Posted 1 day ago (2026-12-01)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11383,51 +11383,25 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
+      "updated_at": "2026-12-03T03:23+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J723",
-    "company": "Unique Identification Authority of India (UIDAI)",
-    "title": "Senior Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-11-30)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-unique-identification-authority-of-india-uidai-4495994716",
-    "source": "Unique Identification Authority of India (UIDAI) Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Unique Identification Authority of India (UIDAI). Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J724",
     "company": "Myntra",
     "title": "Lead Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 48 minutes ago (2026-12-01)",
+    "posted": "Posted 5 hours ago (2026-12-02)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-myntra-4497026836",
+    "link": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-myntra-4496926708",
     "source": "Myntra Careers (Verified)",
     "why_fits": "Core Data Science / Applied Science role at Myntra. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
@@ -11435,18 +11409,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
+      "updated_at": "2026-12-03T03:23+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J725",
+    "id": "J724",
     "company": "C5i",
     "title": "Senior Data Scientist: Immediate Joiner : 1092",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 9 hours ago (2026-12-01)",
+    "posted": "Posted 1 day ago (2026-12-01)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11461,51 +11435,25 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
+      "updated_at": "2026-12-03T03:23+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J726",
-    "company": "HuntingCube",
-    "title": "Lead ML Scientist",
-    "location": "Bengaluru East, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 4 hours ago (2026-12-01)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/lead-ml-scientist-at-huntingcube-4497040536",
-    "source": "HuntingCube Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at HuntingCube. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J727",
+    "id": "J725",
     "company": "Deltek",
     "title": "Sr Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 12 hours ago (2026-12-01)",
+    "posted": "Posted 5 hours ago (2026-12-02)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-deltek-4492445977",
+    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-deltek-4497668617",
     "source": "Deltek Careers (Verified)",
     "why_fits": "Core Data Science / Applied Science role at Deltek. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
@@ -11513,59 +11461,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J728",
-    "company": "GenSpark",
-    "title": "Lead  and Senior Data Scientist (with CPG)",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 10 hours ago (2026-12-01)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/lead-and-senior-data-scientist-with-cpg-at-genspark-4496726970",
-    "source": "GenSpark Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at GenSpark. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J729",
-    "company": "AstraZeneca",
-    "title": "Senior Specialist - Decision Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 6 hours ago (2026-12-01)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-specialist-decision-scientist-at-astrazeneca-4496639038",
-    "source": "AstraZeneca Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at AstraZeneca. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-02T04:28+05:30"
+      "updated_at": "2026-12-03T03:23+05:30"
     },
     "tier": "other"
   }
