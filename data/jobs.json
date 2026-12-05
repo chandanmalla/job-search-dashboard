@@ -11331,7 +11331,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
+      "updated_at": "2026-12-05T09:16+05:30"
     },
     "tier": "top"
   },
@@ -11357,12 +11357,64 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
+      "updated_at": "2026-12-05T09:16+05:30"
     },
     "tier": "other"
   },
   {
     "id": "J722",
+    "company": "Uplers",
+    "title": "Senior Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 11 hours ago (2026-12-04)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-uplers-4498529846",
+    "source": "Uplers Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Uplers. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-05T09:16+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J723",
+    "company": "Shell",
+    "title": "Computational Data Science Researcher",
+    "location": "Bengaluru East, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 16 hours ago (2026-12-04)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/computational-data-science-researcher-at-shell-4497526043",
+    "source": "Shell Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Shell. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-05T09:16+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J724",
     "company": "Codemonk",
     "title": "Applied Scientist",
     "location": "Bengaluru, Karnataka, India",
@@ -11383,59 +11435,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J723",
-    "company": "Uplers",
-    "title": "Senior Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 4 hours ago (2026-12-04)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-uplers-4498529846",
-    "source": "Uplers Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Uplers. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J724",
-    "company": "Shell",
-    "title": "Computational Data Science Researcher",
-    "location": "Bengaluru East, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 9 hours ago (2026-12-04)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/computational-data-science-researcher-at-shell-4497526043",
-    "source": "Shell Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Shell. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
+      "updated_at": "2026-12-05T09:16+05:30"
     },
     "tier": "other"
   },
@@ -11461,7 +11461,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
+      "updated_at": "2026-12-05T09:16+05:30"
     },
     "tier": "other"
   },
@@ -11472,7 +11472,7 @@
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 14 hours ago (2026-12-04)",
+    "posted": "Posted 21 hours ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11487,7 +11487,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
+      "updated_at": "2026-12-05T09:16+05:30"
     },
     "tier": "other"
   },
@@ -11513,7 +11513,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
+      "updated_at": "2026-12-05T09:16+05:30"
     },
     "tier": "other"
   },
@@ -11524,7 +11524,7 @@
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 4 hours ago (2026-12-04)",
+    "posted": "Posted 11 hours ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11539,7 +11539,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
+      "updated_at": "2026-12-05T09:16+05:30"
     },
     "tier": "other"
   },
@@ -11550,7 +11550,7 @@
     "location": "Bangkok, Bangkok City, Thailand",
     "city": "Bangkok, Bangkok City, Thailand",
     "country": "Thailand",
-    "posted": "Posted 6 hours ago (2026-12-04)",
+    "posted": "Posted 12 hours ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11565,7 +11565,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T02:37+05:30"
+      "updated_at": "2026-12-05T09:16+05:30"
     },
     "tier": "top"
   }
