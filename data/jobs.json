@@ -11331,44 +11331,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
+      "updated_at": "2026-12-05T19:09+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J721",
-    "company": "StockGro",
-    "title": "Senior Data Scientist- Conversational AI",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-03)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-conversational-ai-at-stockgro-4432525788",
-    "source": "StockGro Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at StockGro. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J722",
     "company": "Uplers",
     "title": "Senior Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 11 hours ago (2026-12-04)",
+    "posted": "Posted 21 hours ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11383,18 +11357,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
+      "updated_at": "2026-12-05T19:09+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J723",
+    "id": "J722",
     "company": "Shell",
     "title": "Computational Data Science Researcher",
     "location": "Bengaluru East, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 16 hours ago (2026-12-04)",
+    "posted": "Posted 1 day ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11409,38 +11383,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
+      "updated_at": "2026-12-05T19:09+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J724",
-    "company": "Codemonk",
-    "title": "Applied Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-03)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/applied-scientist-at-codemonk-4497140581",
-    "source": "Codemonk Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Codemonk. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J725",
+    "id": "J723",
     "company": "MKS Inc.",
     "title": "Senior Supply Chain Data Scientist",
     "location": "Bangalore Rural, Karnataka, India",
@@ -11461,18 +11409,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
+      "updated_at": "2026-12-05T19:09+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J726",
+    "id": "J724",
     "company": "Archer",
     "title": "Senior Applied Scientist, Forecasting",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 21 hours ago (2026-12-04)",
+    "posted": "Posted 1 day ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11487,44 +11435,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
+      "updated_at": "2026-12-05T19:09+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J727",
-    "company": "Xunova",
-    "title": "Senior Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-03)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-xunova-4497128231",
-    "source": "Xunova Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Xunova. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J728",
+    "id": "J725",
     "company": "Deltek",
     "title": "Sr Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 11 hours ago (2026-12-04)",
+    "posted": "Posted 21 hours ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11539,18 +11461,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
+      "updated_at": "2026-12-05T19:09+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J729",
+    "id": "J726",
     "company": "LINE MAN Wongnai",
     "title": "Senior/Lead Data Scientist (Applied AI Research)",
     "location": "Bangkok, Bangkok City, Thailand",
     "city": "Bangkok, Bangkok City, Thailand",
     "country": "Thailand",
-    "posted": "Posted 12 hours ago (2026-12-04)",
+    "posted": "Posted 22 hours ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11565,7 +11487,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-05T09:16+05:30"
+      "updated_at": "2026-12-05T19:09+05:30"
     },
     "tier": "top"
   }
