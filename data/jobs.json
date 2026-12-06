@@ -11331,7 +11331,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-06T08:55+05:30"
+      "updated_at": "2026-12-06T19:23+05:30"
     },
     "tier": "top"
   },
@@ -11357,64 +11357,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-06T08:55+05:30"
+      "updated_at": "2026-12-06T19:23+05:30"
     },
     "tier": "other"
   },
   {
     "id": "J722",
-    "company": "Shell",
-    "title": "Computational Data Science Researcher",
-    "location": "Bengaluru East, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-04)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/computational-data-science-researcher-at-shell-4497526043",
-    "source": "Shell Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Shell. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-06T08:55+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J723",
-    "company": "Archer",
-    "title": "Senior Applied Scientist, Forecasting",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-04)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-applied-scientist-forecasting-at-archer-4497387852",
-    "source": "Archer Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Archer. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-06T08:55+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J724",
     "company": "Deltek",
     "title": "Sr Data Scientist",
     "location": "Bengaluru, Karnataka, India",
@@ -11435,12 +11383,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-06T08:55+05:30"
+      "updated_at": "2026-12-06T19:23+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J725",
+    "id": "J723",
     "company": "LINE MAN Wongnai",
     "title": "Senior/Lead Data Scientist (Applied AI Research)",
     "location": "Bangkok, Bangkok City, Thailand",
@@ -11461,33 +11409,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-06T08:55+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J726",
-    "company": "Wise",
-    "title": "Lead Data Scientist - Agentic AI / AML",
-    "location": "London Area, United Kingdom",
-    "city": "London",
-    "country": "UK",
-    "posted": "Posted 13 hours ago (2026-12-05)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "Plausible / UK or AU Skilled Worker sponsor",
-    "visaCat": "Plausible but unverified",
-    "reloc": "Not stated",
-    "link": "https://uk.linkedin.com/jobs/view/lead-data-scientist-agentic-ai-aml-at-wise-4472565861",
-    "source": "Wise Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Wise. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-06T08:55+05:30"
+      "updated_at": "2026-12-06T19:23+05:30"
     },
     "tier": "top"
   }
