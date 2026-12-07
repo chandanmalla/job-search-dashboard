@@ -11331,7 +11331,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-07T03:32+05:30"
+      "updated_at": "2026-12-07T09:17+05:30"
     },
     "tier": "top"
   },
@@ -11342,7 +11342,7 @@
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 3 hours ago (2026-12-06)",
+    "posted": "Posted 8 hours ago (2026-12-06)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11357,12 +11357,38 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-07T03:32+05:30"
+      "updated_at": "2026-12-07T09:17+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J722",
+    "company": "LINE MAN Wongnai",
+    "title": "Senior/Lead Data Scientist (Applied AI Research)",
+    "location": "Bangkok, Bangkok City, Thailand",
+    "city": "Bangkok, Bangkok City, Thailand",
+    "country": "Thailand",
+    "posted": "Posted 2 days ago (2026-12-04)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "Employer-sponsored work visa typical (check posting)",
+    "visaCat": "Unknown",
+    "reloc": "Relocation-friendly employer (not stated in posting)",
+    "link": "https://th.linkedin.com/jobs/view/senior-lead-data-scientist-applied-ai-research-at-line-man-wongnai-4472523016",
+    "source": "LINE MAN Wongnai Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at LINE MAN Wongnai. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-07T09:17+05:30"
+    },
+    "tier": "top"
+  },
+  {
+    "id": "J723",
     "company": "Wise",
     "title": "Lead Data Scientist - Agentic AI / AML",
     "location": "London Area, United Kingdom",
@@ -11383,7 +11409,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-07T03:32+05:30"
+      "updated_at": "2026-12-07T09:17+05:30"
     },
     "tier": "top"
   }
