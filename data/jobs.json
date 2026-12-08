@@ -11331,44 +11331,96 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-07T21:30+05:30"
+      "updated_at": "2026-12-08T10:55+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J721",
-    "company": "Welocity.ai",
-    "title": "Agentic AI Senior Data Scientist",
+    "company": "WapHire",
+    "title": "Sr Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 5 hours ago (2026-12-07)",
+    "posted": "Posted 4 hours ago (2026-12-08)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/agentic-ai-senior-data-scientist-at-welocity-ai-4496441894",
-    "source": "Welocity.ai Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Welocity.ai. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-waphire-4499479718",
+    "source": "WapHire Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at WapHire. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
     "expYears": "not stated",
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-07T21:30+05:30"
+      "updated_at": "2026-12-08T10:55+05:30"
     },
     "tier": "other"
   },
   {
     "id": "J722",
+    "company": "Events by L",
+    "title": "Senior Data Scientist (Decisioning)",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 12 hours ago (2026-12-07)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-decisioning-at-events-by-l-4499283466",
+    "source": "Events by L Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Events by L. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-08T10:55+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J723",
+    "company": "Accompany Akki",
+    "title": "Sr Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 3 hours ago (2026-12-08)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-accompany-akki-4498678241",
+    "source": "Accompany Akki Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Accompany Akki. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-08T10:55+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J724",
     "company": "EY",
     "title": "EY-GDS Consulting-AI And DATA-Data Scientist-AROA-Senior",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 21 hours ago (2026-12-06)",
+    "posted": "Posted 1 day ago (2026-12-06)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11383,18 +11435,70 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-07T21:30+05:30"
+      "updated_at": "2026-12-08T10:55+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J723",
+    "id": "J725",
+    "company": "Cardinal Health",
+    "title": "Sr. Data Scientist, Data Science",
+    "location": "Bengaluru East, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 12 hours ago (2026-12-07)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-data-science-at-cardinal-health-4496496094",
+    "source": "Cardinal Health Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Cardinal Health. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-08T10:55+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J726",
+    "company": "Welocity.ai",
+    "title": "Agentic AI Senior Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 19 hours ago (2026-12-07)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/agentic-ai-senior-data-scientist-at-welocity-ai-4496441894",
+    "source": "Welocity.ai Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Welocity.ai. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-08T10:55+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J727",
     "company": "SAP",
     "title": "Senior Data and Applied Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 4 hours ago (2026-12-07)",
+    "posted": "Posted 18 hours ago (2026-12-07)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11409,38 +11513,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-07T21:30+05:30"
+      "updated_at": "2026-12-08T10:55+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J724",
-    "company": "SymphonyAI",
-    "title": "Lead Data Scientist – Demand Forecasting &amp; Optimization",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 9 hours ago (2026-12-07)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/lead-data-scientist-%E2%80%93-demand-forecasting-optimization-at-symphonyai-4489988575",
-    "source": "SymphonyAI Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at SymphonyAI. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-07T21:30+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J725",
+    "id": "J728",
     "company": "LINE MAN Wongnai",
     "title": "Senior/Lead Data Scientist (Applied AI Research)",
     "location": "Bangkok, Bangkok City, Thailand",
@@ -11461,7 +11539,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-07T21:30+05:30"
+      "updated_at": "2026-12-08T10:55+05:30"
     },
     "tier": "top"
   }
