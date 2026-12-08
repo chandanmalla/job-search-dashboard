@@ -11316,7 +11316,7 @@
     "location": "London, United Kingdom",
     "city": "London",
     "country": "UK",
-    "posted": "Updated 2026-12-04",
+    "posted": "Updated 2026-12-08",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, causal inference, deep learning, PyTorch, SQL",
@@ -11331,44 +11331,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
+      "updated_at": "2026-12-09T00:26+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J721",
-    "company": "WapHire",
-    "title": "Sr Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 4 hours ago (2026-12-08)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-waphire-4499479718",
-    "source": "WapHire Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at WapHire. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J722",
     "company": "Events by L",
     "title": "Senior Data Scientist (Decisioning)",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 12 hours ago (2026-12-07)",
+    "posted": "Posted 1 day ago (2026-12-07)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11383,96 +11357,44 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
+      "updated_at": "2026-12-09T00:26+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J722",
+    "company": "WapHire",
+    "title": "Sr Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 17 hours ago (2026-12-08)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-waphire-4499479718",
+    "source": "WapHire Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at WapHire. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-09T00:26+05:30"
     },
     "tier": "other"
   },
   {
     "id": "J723",
-    "company": "Accompany Akki",
-    "title": "Sr Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 3 hours ago (2026-12-08)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-accompany-akki-4498678241",
-    "source": "Accompany Akki Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Accompany Akki. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J724",
-    "company": "EY",
-    "title": "EY-GDS Consulting-AI And DATA-Data Scientist-AROA-Senior",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-06)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/ey-gds-consulting-ai-and-data-data-scientist-aroa-senior-at-ey-4485837625",
-    "source": "EY Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at EY. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J725",
-    "company": "Cardinal Health",
-    "title": "Sr. Data Scientist, Data Science",
-    "location": "Bengaluru East, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 12 hours ago (2026-12-07)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-data-science-at-cardinal-health-4496496094",
-    "source": "Cardinal Health Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Cardinal Health. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J726",
     "company": "Welocity.ai",
     "title": "Agentic AI Senior Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 19 hours ago (2026-12-07)",
+    "posted": "Posted 1 day ago (2026-12-07)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11487,35 +11409,113 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
+      "updated_at": "2026-12-09T00:26+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J727",
-    "company": "SAP",
-    "title": "Senior Data and Applied Scientist",
+    "id": "J724",
+    "company": "Netcore Unbxd",
+    "title": "Senior Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 18 hours ago (2026-12-07)",
+    "posted": "Posted 3 hours ago (2026-12-08)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-and-applied-scientist-at-sap-4496442871",
-    "source": "SAP Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at SAP. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-netcore-unbxd-4499880722",
+    "source": "Netcore Unbxd Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Netcore Unbxd. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
     "expYears": "not stated",
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
+      "updated_at": "2026-12-09T00:26+05:30"
     },
-    "tier": "top"
+    "tier": "other"
+  },
+  {
+    "id": "J725",
+    "company": "Accompany Akki",
+    "title": "Sr Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 17 hours ago (2026-12-08)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-accompany-akki-4498678241",
+    "source": "Accompany Akki Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Accompany Akki. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-09T00:26+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J726",
+    "company": "Cardinal Health",
+    "title": "Sr. Data Scientist, Data Science",
+    "location": "Bengaluru East, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 1 day ago (2026-12-07)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-data-science-at-cardinal-health-4496496094",
+    "source": "Cardinal Health Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Cardinal Health. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-09T00:26+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J727",
+    "company": "Talento HR",
+    "title": "Data Science Specialist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 11 hours ago (2026-12-08)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/data-science-specialist-at-talento-hr-4496887215",
+    "source": "Talento HR Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Talento HR. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-09T00:26+05:30"
+    },
+    "tier": "other"
   },
   {
     "id": "J728",
@@ -11524,7 +11524,7 @@
     "location": "Bangkok, Bangkok City, Thailand",
     "city": "Bangkok, Bangkok City, Thailand",
     "country": "Thailand",
-    "posted": "Posted 3 days ago (2026-12-04)",
+    "posted": "Posted 4 days ago (2026-12-04)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11539,7 +11539,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-08T10:55+05:30"
+      "updated_at": "2026-12-09T00:26+05:30"
     },
     "tier": "top"
   }
