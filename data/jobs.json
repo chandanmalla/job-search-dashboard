@@ -11331,7 +11331,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
+      "updated_at": "2026-12-09T10:30+05:30"
     },
     "tier": "top"
   },
@@ -11357,7 +11357,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
+      "updated_at": "2026-12-09T10:30+05:30"
     },
     "tier": "other"
   },
@@ -11368,7 +11368,7 @@
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 17 hours ago (2026-12-08)",
+    "posted": "Posted 1 day ago (2026-12-08)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11383,7 +11383,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
+      "updated_at": "2026-12-09T10:30+05:30"
     },
     "tier": "other"
   },
@@ -11409,44 +11409,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
+      "updated_at": "2026-12-09T10:30+05:30"
     },
     "tier": "other"
   },
   {
     "id": "J724",
-    "company": "Netcore Unbxd",
-    "title": "Senior Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 3 hours ago (2026-12-08)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-netcore-unbxd-4499880722",
-    "source": "Netcore Unbxd Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Netcore Unbxd. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J725",
     "company": "Accompany Akki",
     "title": "Sr Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 17 hours ago (2026-12-08)",
+    "posted": "Posted 1 day ago (2026-12-08)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11461,7 +11435,33 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
+      "updated_at": "2026-12-09T10:30+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J725",
+    "company": "Netcore Unbxd",
+    "title": "Senior Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 14 hours ago (2026-12-08)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-netcore-unbxd-4499880722",
+    "source": "Netcore Unbxd Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Netcore Unbxd. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-09T10:30+05:30"
     },
     "tier": "other"
   },
@@ -11487,7 +11487,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
+      "updated_at": "2026-12-09T10:30+05:30"
     },
     "tier": "other"
   },
@@ -11498,7 +11498,7 @@
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 11 hours ago (2026-12-08)",
+    "posted": "Posted 21 hours ago (2026-12-08)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11513,7 +11513,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
+      "updated_at": "2026-12-09T10:30+05:30"
     },
     "tier": "other"
   },
@@ -11539,7 +11539,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-09T00:26+05:30"
+      "updated_at": "2026-12-09T10:30+05:30"
     },
     "tier": "top"
   }
