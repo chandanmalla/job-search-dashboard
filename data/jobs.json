@@ -11331,7 +11331,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T03:02+05:30"
+      "updated_at": "2026-12-10T16:12+05:30"
     },
     "tier": "top"
   },
@@ -11357,96 +11357,44 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T03:02+05:30"
+      "updated_at": "2026-12-10T16:12+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J722",
-    "company": "Accompany Akki",
-    "title": "Sr Data Scientist",
+    "company": "Walmart Global Tech India",
+    "title": "Senior, Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 1 day ago (2026-12-08)",
+    "posted": "Posted 44 minutes ago (2026-12-10)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-accompany-akki-4498678241",
-    "source": "Accompany Akki Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Accompany Akki. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-walmart-global-tech-india-4491325408",
+    "source": "Walmart Global Tech India Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Walmart Global Tech India. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
     "expYears": "not stated",
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T03:02+05:30"
+      "updated_at": "2026-12-10T16:12+05:30"
     },
-    "tier": "other"
+    "tier": "top"
   },
   {
     "id": "J723",
-    "company": "Xunova",
-    "title": "Senior Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 11 hours ago (2026-12-09)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-xunova-4499335413",
-    "source": "Xunova Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Xunova. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-10T03:02+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J724",
-    "company": "WeRize",
-    "title": "Lead Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 13 hours ago (2026-12-09)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-werize-4499321505",
-    "source": "WeRize Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at WeRize. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-10T03:02+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J725",
     "company": "Quantiphi",
     "title": "Research Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 10 hours ago (2026-12-09)",
+    "posted": "Posted 23 hours ago (2026-12-09)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11461,33 +11409,59 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T03:02+05:30"
+      "updated_at": "2026-12-10T16:12+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J726",
-    "company": "LINE MAN Wongnai",
-    "title": "Senior/Lead Data Scientist (Applied AI Research)",
-    "location": "Bangkok, Bangkok City, Thailand",
-    "city": "Bangkok, Bangkok City, Thailand",
-    "country": "Thailand",
-    "posted": "Posted 5 days ago (2026-12-04)",
+    "id": "J724",
+    "company": "WeRize",
+    "title": "Lead Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 1 day ago (2026-12-09)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "Employer-sponsored work visa typical (check posting)",
-    "visaCat": "Unknown",
-    "reloc": "Relocation-friendly employer (not stated in posting)",
-    "link": "https://th.linkedin.com/jobs/view/senior-lead-data-scientist-applied-ai-research-at-line-man-wongnai-4472523016",
-    "source": "LINE MAN Wongnai Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at LINE MAN Wongnai. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-werize-4499321505",
+    "source": "WeRize Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at WeRize. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
     "expYears": "not stated",
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T03:02+05:30"
+      "updated_at": "2026-12-10T16:12+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J725",
+    "company": "Wise",
+    "title": "Lead Data Scientist - ML Research Lab",
+    "location": "London Area, United Kingdom",
+    "city": "London",
+    "country": "UK",
+    "posted": "Posted 11 hours ago (2026-12-09)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "Plausible / UK or AU Skilled Worker sponsor",
+    "visaCat": "Plausible but unverified",
+    "reloc": "Not stated",
+    "link": "https://uk.linkedin.com/jobs/view/lead-data-scientist-ml-research-lab-at-wise-4499621542",
+    "source": "Wise Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Wise. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-10T16:12+05:30"
     },
     "tier": "top"
   }
