@@ -11331,44 +11331,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T16:12+05:30"
+      "updated_at": "2026-12-11T11:34+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J721",
-    "company": "Swiggy",
-    "title": "Applied Scientist II",
-    "location": "Bengaluru, IN",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 2026-12-09",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, ML, Python, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://jobs.smartrecruiters.com/Swiggy/6000000001640114",
-    "source": "Swiggy Careers (SmartRecruiters)",
-    "why_fits": "Core Data Science / Applied Science role at Swiggy.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-10T16:12+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J722",
     "company": "Walmart Global Tech India",
     "title": "Senior, Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 44 minutes ago (2026-12-10)",
+    "posted": "Posted 20 hours ago (2026-12-10)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11383,38 +11357,90 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T16:12+05:30"
+      "updated_at": "2026-12-11T11:34+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J723",
-    "company": "Quantiphi",
-    "title": "Research Scientist",
-    "location": "Bengaluru, Karnataka, India",
+    "id": "J722",
+    "company": "Deltek",
+    "title": "Senior Data Scientist (Master Data Management)",
+    "location": "Bangalore Urban, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 23 hours ago (2026-12-09)",
+    "posted": "Posted 15 hours ago (2026-12-10)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/research-scientist-at-quantiphi-4491150189",
-    "source": "Quantiphi Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Quantiphi. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-master-data-management-at-deltek-4499707083",
+    "source": "Deltek Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Deltek. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
     "expYears": "not stated",
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T16:12+05:30"
+      "updated_at": "2026-12-11T11:34+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J723",
+    "company": "Tazapay",
+    "title": "Lead Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 1 day ago (2026-12-09)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-tazapay-4499687791",
+    "source": "Tazapay Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Tazapay. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-11T11:34+05:30"
     },
     "tier": "other"
   },
   {
     "id": "J724",
+    "company": "TE Connectivity",
+    "title": "SR. DATA SCIENTIST",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 12 hours ago (2026-12-10)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-at-te-connectivity-4500887270",
+    "source": "TE Connectivity Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at TE Connectivity. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-11T11:34+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J725",
     "company": "WeRize",
     "title": "Lead Data Scientist",
     "location": "Bengaluru, Karnataka, India",
@@ -11435,18 +11461,70 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T16:12+05:30"
+      "updated_at": "2026-12-11T11:34+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J725",
+    "id": "J726",
+    "company": "Quantiphi",
+    "title": "Research Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 1 day ago (2026-12-09)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/research-scientist-at-quantiphi-4491150189",
+    "source": "Quantiphi Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Quantiphi. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-11T11:34+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J727",
+    "company": "LINE MAN Wongnai",
+    "title": "Senior/Lead Data Scientist (Applied AI Research)",
+    "location": "Bangkok, Bangkok City, Thailand",
+    "city": "Bangkok, Bangkok City, Thailand",
+    "country": "Thailand",
+    "posted": "Posted 6 days ago (2026-12-04)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "Employer-sponsored work visa typical (check posting)",
+    "visaCat": "Unknown",
+    "reloc": "Relocation-friendly employer (not stated in posting)",
+    "link": "https://th.linkedin.com/jobs/view/senior-lead-data-scientist-applied-ai-research-at-line-man-wongnai-4472523016",
+    "source": "LINE MAN Wongnai Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at LINE MAN Wongnai. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-11T11:34+05:30"
+    },
+    "tier": "top"
+  },
+  {
+    "id": "J728",
     "company": "Wise",
     "title": "Lead Data Scientist - ML Research Lab",
     "location": "London Area, United Kingdom",
     "city": "London",
     "country": "UK",
-    "posted": "Posted 11 hours ago (2026-12-09)",
+    "posted": "Posted 1 day ago (2026-12-09)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11461,7 +11539,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-10T16:12+05:30"
+      "updated_at": "2026-12-11T11:34+05:30"
     },
     "tier": "top"
   }
