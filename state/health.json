@@ -1,8 +1,8 @@
 {
   "mode": "crawl",
   "ok": true,
-  "started_at": "2026-12-11T23:48:41Z",
-  "finished_at": "2026-12-11T23:50:09Z",
+  "started_at": "2026-12-12T14:59:11Z",
+  "finished_at": "2026-12-12T15:02:47Z",
   "missing_files": [],
   "unresolved_imports": [],
   "steps": [
@@ -29,7 +29,7 @@
     {
       "name": "sweep_crawler",
       "status": "ok",
-      "detail": "  jobspy          [reloc] naukri India 'data scientist'         kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] naukri India 'applied scientist'      kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] naukri India 'lead scientist'         kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor Bengaluru 'data scientist'  kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor Bengaluru 'applied scientis kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed London '\"data scientist\" OR '  kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed United Kingdom '\"data scientis kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor London 'data scientist'     kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor London 'applied scientist'  kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed Sydney '\"data scientist\" OR '  kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed Melbourne '\"data scientist\" OR kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor Sydney 'data scientist'     kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed Bangkok '\"data scientist\" OR ' kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed Dubai '\"data scientist\" OR '   kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n[sweep_crawler] Sources: 120 | errors: 17\n[sweep_crawler] New roles by section: top-tier=16 other-companies=7\n[feed-health] 1 feed(s) failing persistently (>=3 runs in a row) or returning 404:\n  [feed-health] greenhouse|[reloc] GetYourGuide: 1 consecutive fail(s), last ok None, last error HTTPError: HTTP Error 404: Not Found\n[line omitted]\n[sweep_crawler] Saved 23 roles to found_jobs_latest.json. Next mode will be: 'new_companies'."
+      "detail": "  jobspy          [reloc] naukri India 'data scientist'         kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] naukri India 'applied scientist'      kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] naukri India 'lead scientist'         kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor Bengaluru 'data scientist'  kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor Bengaluru 'applied scientis kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed London '\"data scientist\" OR '  kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed United Kingdom '\"data scientis kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor London 'data scientist'     kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor London 'applied scientist'  kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed Sydney '\"data scientist\" OR '  kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed Melbourne '\"data scientist\" OR kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] glassdoor Sydney 'data scientist'     kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed Bangkok '\"data scientist\" OR ' kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n  jobspy          [reloc] indeed Dubai '\"data scientist\" OR '   kept=0   ERROR ModuleNotFoundError: No module named 'jobspy'\n[sweep_crawler] Sources: 120 | errors: 22\n[sweep_crawler] New roles by section: top-tier=14 other-companies=5\n[feed-health] 1 feed(s) failing persistently (>=3 runs in a row) or returning 404:\n  [feed-health] greenhouse|[reloc] GetYourGuide: 1 consecutive fail(s), last ok None, last error HTTPError: HTTP Error 404: Not Found\n[line omitted]\n[sweep_crawler] Saved 19 roles to found_jobs_latest.json. Next mode will be: 'new_companies'."
     },
     {
       "name": "auto_referral_needed",
@@ -44,17 +44,17 @@
     {
       "name": "generate_report",
       "status": "ok",
-      "detail": "[excel] Saved: /home/runner/work/job-search-dashboard/job-search-dashboard/state/private/reports/job_report_20261211_2350.xlsx\n[html] Saved: /home/runner/work/job-search-dashboard/job-search-dashboard/state/private/reports/job_dashboard_20261211_2350.html\n[main] Telegram disabled (--no-telegram).\n[main] Done. 11 new jobs. Reports at /home/runner/work/job-search-dashboard/job-search-dashboard/state/private/reports"
+      "detail": "[excel] Saved: /home/runner/work/job-search-dashboard/job-search-dashboard/state/private/reports/job_report_20261212_1502.xlsx\n[html] Saved: /home/runner/work/job-search-dashboard/job-search-dashboard/state/private/reports/job_dashboard_20261212_1502.html\n[main] Telegram disabled (--no-telegram).\n[main] Done. 8 new jobs. Reports at /home/runner/work/job-search-dashboard/job-search-dashboard/state/private/reports"
     },
     {
       "name": "auto_referral_needed_after",
       "status": "ok",
-      "detail": "[auto_ref] flagged=11"
+      "detail": "[auto_ref] flagged=8"
     },
     {
       "name": "merge_referral_updates_after",
       "status": "ok",
-      "detail": "[merge] 269 referral + 172 applied records, rewritten=1 (applied_touches=0, skipped_touches=22, unknown_job_id_count=0)"
+      "detail": "[merge] 266 referral + 172 applied records, rewritten=1 (applied_touches=0, skipped_touches=22, unknown_job_id_count=0)"
     },
     {
       "name": "build_site",

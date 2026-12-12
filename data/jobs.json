@@ -11331,44 +11331,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
+      "updated_at": "2026-12-12T20:32+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J721",
-    "company": "Walmart Global Tech India",
-    "title": "SENIOR, DATA SCIENTIST",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-10)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-walmart-global-tech-india-4500662616",
-    "source": "Walmart Global Tech India Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Walmart Global Tech India. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J722",
     "company": "Moody's Corporation",
     "title": "Sr Data Scientist- Digital Assets/ Blockchain",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 12 hours ago (2026-12-11)",
+    "posted": "Posted 1 day ago (2026-12-11)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11383,44 +11357,44 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
+      "updated_at": "2026-12-12T20:32+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J723",
-    "company": "Schneider Electric",
-    "title": "Expert, Data Scientist",
+    "id": "J722",
+    "company": "QpiAI",
+    "title": "Lead Research Scientist, Quantum AI",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 1 day ago (2026-12-10)",
+    "posted": "Posted 4 hours ago (2026-12-12)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/expert-data-scientist-at-schneider-electric-4500693199",
-    "source": "Schneider Electric Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Schneider Electric. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "link": "https://in.linkedin.com/jobs/view/lead-research-scientist-quantum-ai-at-qpiai-4497136896",
+    "source": "QpiAI Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at QpiAI. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
     "expYears": "not stated",
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
+      "updated_at": "2026-12-12T20:32+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J724",
+    "id": "J723",
     "company": "EY",
     "title": "TTT-Data Scientist-Tax Senior",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 12 hours ago (2026-12-11)",
+    "posted": "Posted 1 day ago (2026-12-11)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11435,96 +11409,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
+      "updated_at": "2026-12-12T20:32+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J725",
-    "company": "Myntra",
-    "title": "Senior Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-10)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-myntra-4500807681",
-    "source": "Myntra Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Myntra. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J726",
-    "company": "Artech",
-    "title": "Senior Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 17 hours ago (2026-12-11)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-artech-4499799735",
-    "source": "Artech Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Artech. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J727",
-    "company": "Deltek",
-    "title": "Senior Data Scientist (Master Data Management)",
-    "location": "Bangalore Urban, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-10)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-master-data-management-at-deltek-4499707083",
-    "source": "Deltek Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Deltek. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J728",
+    "id": "J724",
     "company": "EY",
     "title": "TTT - Data Scientist - Tax Senior",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 6 hours ago (2026-12-11)",
+    "posted": "Posted 21 hours ago (2026-12-11)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11539,18 +11435,44 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
+      "updated_at": "2026-12-12T20:32+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J729",
+    "id": "J725",
+    "company": "Artech",
+    "title": "Senior Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 1 day ago (2026-12-11)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-artech-4499799735",
+    "source": "Artech Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Artech. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-12T20:32+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J726",
     "company": "Zorba AI",
     "title": "Data Scientist / Machine Learning Lead",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 18 hours ago (2026-12-11)",
+    "posted": "Posted 1 day ago (2026-12-11)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11565,18 +11487,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
+      "updated_at": "2026-12-12T20:32+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J730",
+    "id": "J727",
     "company": "ADM",
     "title": "Senior Data Scientist [T500-31496]",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 12 hours ago (2026-12-11)",
+    "posted": "Posted 1 day ago (2026-12-11)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11591,7 +11513,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T05:20+05:30"
+      "updated_at": "2026-12-12T20:32+05:30"
     },
     "tier": "other"
   }
