@@ -11331,7 +11331,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T20:32+05:30"
+      "updated_at": "2026-12-13T12:08+05:30"
     },
     "tier": "top"
   },
@@ -11357,38 +11357,12 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T20:32+05:30"
+      "updated_at": "2026-12-13T12:08+05:30"
     },
     "tier": "other"
   },
   {
     "id": "J722",
-    "company": "QpiAI",
-    "title": "Lead Research Scientist, Quantum AI",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 4 hours ago (2026-12-12)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/lead-research-scientist-quantum-ai-at-qpiai-4497136896",
-    "source": "QpiAI Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at QpiAI. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-12T20:32+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J723",
     "company": "EY",
     "title": "TTT-Data Scientist-Tax Senior",
     "location": "Bengaluru, Karnataka, India",
@@ -11409,18 +11383,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T20:32+05:30"
+      "updated_at": "2026-12-13T12:08+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J724",
+    "id": "J723",
     "company": "EY",
     "title": "TTT - Data Scientist - Tax Senior",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 21 hours ago (2026-12-11)",
+    "posted": "Posted 1 day ago (2026-12-11)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11435,64 +11409,38 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T20:32+05:30"
+      "updated_at": "2026-12-13T12:08+05:30"
     },
     "tier": "top"
   },
   {
+    "id": "J724",
+    "company": "QpiAI",
+    "title": "Lead Research Scientist, Quantum AI",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 20 hours ago (2026-12-12)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/lead-research-scientist-quantum-ai-at-qpiai-4497136896",
+    "source": "QpiAI Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at QpiAI. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-13T12:08+05:30"
+    },
+    "tier": "other"
+  },
+  {
     "id": "J725",
-    "company": "Artech",
-    "title": "Senior Data Scientist",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-11)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-artech-4499799735",
-    "source": "Artech Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Artech. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-12T20:32+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J726",
-    "company": "Zorba AI",
-    "title": "Data Scientist / Machine Learning Lead",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-11)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/data-scientist-machine-learning-lead-at-zorba-ai-4500108432",
-    "source": "Zorba AI Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Zorba AI. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-12T20:32+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J727",
     "company": "ADM",
     "title": "Senior Data Scientist [T500-31496]",
     "location": "Bengaluru, Karnataka, India",
@@ -11513,7 +11461,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-12T20:32+05:30"
+      "updated_at": "2026-12-13T12:08+05:30"
     },
     "tier": "other"
   }
