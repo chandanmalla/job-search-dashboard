@@ -11331,96 +11331,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-13T12:08+05:30"
+      "updated_at": "2026-12-14T05:33+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J721",
-    "company": "Moody's Corporation",
-    "title": "Sr Data Scientist- Digital Assets/ Blockchain",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-11)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/sr-data-scientist-digital-assets-blockchain-at-moody-s-corporation-4492780477",
-    "source": "Moody's Corporation Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Moody's Corporation. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-13T12:08+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J722",
-    "company": "EY",
-    "title": "TTT-Data Scientist-Tax Senior",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-11)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/ttt-data-scientist-tax-senior-at-ey-4499147248",
-    "source": "EY Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at EY. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-13T12:08+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J723",
-    "company": "EY",
-    "title": "TTT - Data Scientist - Tax Senior",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-11)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/ttt-data-scientist-tax-senior-at-ey-4499181270",
-    "source": "EY Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at EY. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-13T12:08+05:30"
-    },
-    "tier": "top"
-  },
-  {
-    "id": "J724",
     "company": "QpiAI",
     "title": "Lead Research Scientist, Quantum AI",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 20 hours ago (2026-12-12)",
+    "posted": "Posted 1 day ago (2026-12-12)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11435,33 +11357,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-13T12:08+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J725",
-    "company": "ADM",
-    "title": "Senior Data Scientist [T500-31496]",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-11)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-t500-31496-at-adm-4501343341",
-    "source": "ADM Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at ADM. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-13T12:08+05:30"
+      "updated_at": "2026-12-14T05:33+05:30"
     },
     "tier": "other"
   }
