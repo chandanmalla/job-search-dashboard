@@ -11331,34 +11331,86 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-14T05:33+05:30"
+      "updated_at": "2026-12-14T20:14+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J721",
-    "company": "QpiAI",
-    "title": "Lead Research Scientist, Quantum AI",
+    "company": "NIELSEN",
+    "title": "Senior AI / ML Data Scientist I",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 1 day ago (2026-12-12)",
+    "posted": "Posted 3 hours ago (2026-12-14)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/lead-research-scientist-quantum-ai-at-qpiai-4497136896",
-    "source": "QpiAI Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at QpiAI. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "link": "https://in.linkedin.com/jobs/view/senior-ai-ml-data-scientist-i-at-nielsen-4499968472",
+    "source": "NIELSEN Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at NIELSEN. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
     "expYears": "not stated",
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-14T05:33+05:30"
+      "updated_at": "2026-12-14T20:14+05:30"
     },
     "tier": "other"
+  },
+  {
+    "id": "J722",
+    "company": "PinnacleU",
+    "title": "Senior Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 4 hours ago (2026-12-14)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-pinnacleu-4499950957",
+    "source": "PinnacleU Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at PinnacleU. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-14T20:14+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J723",
+    "company": "Google",
+    "title": "Research Scientist, Generative Media and Multimodal LLM",
+    "location": "Sydney, New South Wales, Australia",
+    "city": "Sydney",
+    "country": "Australia",
+    "posted": "Posted 38 minutes ago (2026-12-14)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "Plausible / UK or AU Skilled Worker sponsor",
+    "visaCat": "Plausible but unverified",
+    "reloc": "Not stated",
+    "link": "https://au.linkedin.com/jobs/view/research-scientist-generative-media-and-multimodal-llm-at-google-4501228694",
+    "source": "Google Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Google. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-14T20:14+05:30"
+    },
+    "tier": "top"
   }
 ]
