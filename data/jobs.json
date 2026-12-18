@@ -11331,7 +11331,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "top"
   },
@@ -11357,7 +11357,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "top"
   },
@@ -11368,7 +11368,7 @@
     "location": "United Kingdom - London",
     "city": "London",
     "country": "UK",
-    "posted": "Posted Posted Today",
+    "posted": "Posted Posted Yesterday",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, deep learning, PyTorch, SQL, production ML",
@@ -11383,7 +11383,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "top"
   },
@@ -11394,7 +11394,7 @@
     "location": "United Kingdom - London",
     "city": "London",
     "country": "UK",
-    "posted": "Posted Posted Today",
+    "posted": "Posted Posted Yesterday",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, deep learning, PyTorch, SQL, production ML",
@@ -11409,7 +11409,7 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "top"
   },
@@ -11420,7 +11420,7 @@
     "location": "Bangalore,India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted Posted Yesterday",
+    "posted": "Posted Posted 2 Days Ago",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, deep learning, PyTorch, SQL, production ML",
@@ -11435,18 +11435,44 @@
     "referral": {
       "status": "apply_direct",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "top"
   },
   {
     "id": "J725",
+    "company": "HSBC",
+    "title": "Senior Data Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 12 hours ago (2026-12-17)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-hsbc-4503489733",
+    "source": "HSBC Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at HSBC. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-18T07:10+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J726",
     "company": "GE Vernova",
     "title": "Sr Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 11 hours ago (2026-12-16)",
+    "posted": "Posted 1 day ago (2026-12-16)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11461,18 +11487,44 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J726",
+    "id": "J727",
+    "company": "Automation Anywhere",
+    "title": "Senior Data Scientist",
+    "location": "Greater Bengaluru Area",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 12 hours ago (2026-12-17)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-automation-anywhere-4487240893",
+    "source": "Automation Anywhere Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Automation Anywhere. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-18T07:10+05:30"
+    },
+    "tier": "other"
+  },
+  {
+    "id": "J728",
     "company": "Lam Research",
     "title": "Data Scientist 4",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 15 hours ago (2026-12-16)",
+    "posted": "Posted 1 day ago (2026-12-16)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11487,18 +11539,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J727",
+    "id": "J729",
     "company": "Docusign",
     "title": "Lead Product Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 8 hours ago (2026-12-16)",
+    "posted": "Posted 1 day ago (2026-12-16)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11513,18 +11565,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J728",
+    "id": "J730",
     "company": "Wesco",
     "title": "Senior Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 11 hours ago (2026-12-16)",
+    "posted": "Posted 1 day ago (2026-12-16)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11539,18 +11591,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J729",
+    "id": "J731",
     "company": "Target in India",
     "title": "Sr. Data Scientist-Merch",
     "location": "Bengaluru East, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 14 hours ago (2026-12-16)",
+    "posted": "Posted 1 day ago (2026-12-16)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11565,18 +11617,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "top"
   },
   {
-    "id": "J730",
+    "id": "J732",
     "company": "WeRize",
     "title": "WeRize - Lead Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 1 hour ago (2026-12-17)",
+    "posted": "Posted 1 day ago (2026-12-17)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11591,44 +11643,18 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "other"
   },
   {
-    "id": "J731",
-    "company": "Wayfair",
-    "title": "Machine Learning Scientist III",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-15)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/machine-learning-scientist-iii-at-wayfair-4493707273",
-    "source": "Wayfair Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Wayfair. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J732",
+    "id": "J733",
     "company": "Deltek",
     "title": "Sr Data Scientist",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 14 hours ago (2026-12-16)",
+    "posted": "Posted 1 day ago (2026-12-16)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
@@ -11643,60 +11669,86 @@
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
-    },
-    "tier": "other"
-  },
-  {
-    "id": "J733",
-    "company": "Definitive Healthcare",
-    "title": "Senior Data Scientist -AA &amp; I",
-    "location": "Bengaluru, Karnataka, India",
-    "city": "Bangalore",
-    "country": "India",
-    "posted": "Posted 1 day ago (2026-12-15)",
-    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
-    "expCat": "Strong",
-    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
-    "visa": "N/A (India role)",
-    "visaCat": "N/A (India role)",
-    "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-aa-i-at-definitive-healthcare-4484326036",
-    "source": "Definitive Healthcare Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Definitive Healthcare. Focused on statistical modeling, causal inference, and ML algorithms.",
-    "isNew": true,
-    "expYears": "not stated",
-    "referral": {
-      "status": "needed",
-      "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "other"
   },
   {
     "id": "J734",
-    "company": "Coupa",
-    "title": "Sr Lead Data Scientist - 11773",
-    "location": "Bengaluru, Karnataka, India",
+    "company": "Celonis",
+    "title": "Senior Data Scientist",
+    "location": "Greater Bengaluru Area",
     "city": "Bangalore",
     "country": "India",
-    "posted": "Posted 1 day ago (2026-12-15)",
+    "posted": "Posted 12 hours ago (2026-12-17)",
     "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
     "expCat": "Strong",
     "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
     "visa": "N/A (India role)",
     "visaCat": "N/A (India role)",
     "reloc": "Not stated",
-    "link": "https://in.linkedin.com/jobs/view/sr-lead-data-scientist-11773-at-coupa-4500377701",
-    "source": "Coupa Careers (Verified)",
-    "why_fits": "Core Data Science / Applied Science role at Coupa. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-scientist-at-celonis-4493816589",
+    "source": "Celonis Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at Celonis. Focused on statistical modeling, causal inference, and ML algorithms.",
     "isNew": true,
     "expYears": "not stated",
     "referral": {
       "status": "needed",
       "contacts": [],
-      "updated_at": "2026-12-17T07:05+05:30"
+      "updated_at": "2026-12-18T07:10+05:30"
     },
     "tier": "other"
+  },
+  {
+    "id": "J735",
+    "company": "SAP",
+    "title": "Senior Data and Applied Scientist",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 7 hours ago (2026-12-17)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/senior-data-and-applied-scientist-at-sap-4493470304",
+    "source": "SAP Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at SAP. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-18T07:10+05:30"
+    },
+    "tier": "top"
+  },
+  {
+    "id": "J736",
+    "company": "JPMorganChase",
+    "title": "Data Scientist Lead - Agentic Solutions",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bangalore",
+    "country": "India",
+    "posted": "Posted 15 hours ago (2026-12-17)",
+    "exp": "Strong fit (Data Science / Applied Science ~5 yrs)",
+    "expCat": "Strong",
+    "tech": "Statistical modeling, experimentation, predictive analytics, PyTorch, SQL",
+    "visa": "N/A (India role)",
+    "visaCat": "N/A (India role)",
+    "reloc": "Not stated",
+    "link": "https://in.linkedin.com/jobs/view/data-scientist-lead-agentic-solutions-at-jpmorganchase-4468800980",
+    "source": "JPMorganChase Careers (Verified)",
+    "why_fits": "Core Data Science / Applied Science role at JPMorganChase. Focused on statistical modeling, causal inference, and ML algorithms.",
+    "isNew": true,
+    "expYears": "not stated",
+    "referral": {
+      "status": "needed",
+      "contacts": [],
+      "updated_at": "2026-12-18T07:10+05:30"
+    },
+    "tier": "top"
   }
 ]
